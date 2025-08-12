@@ -1,0 +1,5 @@
+MVP Scope Approval — Halal OS Phase 1 (Summary)
+Approved on: 2025-08-11
+Prepared by: Tapiwa Kuuya
+Scope: Android launcher + Safe Browser + Android DNS filter; Desktop DNS controller + Chrome/Edge extension; Halal Hub (curated tiles). Out of scope: iOS launcher, OS forks, full crawler.
+Acceptance criteria summarized per doc; profiles: Child, Teen, Adult-Strict, Adult-Balanced, Admin.

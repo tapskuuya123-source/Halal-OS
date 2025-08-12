@@ -1,0 +1,23 @@
+Epic,Task,Owner,Priority,Estimate_days,Acceptance
+Android Launcher,"Project setup (Gradle, minSdk 29)",Tapiwa,High,1,Project builds
+Android Launcher,Home layout with prayer times card,Tapiwa,High,2,Times render offline after first sync
+Android Launcher,Safe Search bar routes to Safe Browser,Tapiwa,High,1,Opens browser with query
+Android Launcher,Profile switcher (Child/Teen/Adult/Admin),Tapiwa,High,2,Profile persists and limits apps
+Safe Browser (Android),Base WebView with SafeSearch enforced,Tapiwa,High,2,Queries append SafeSearch params
+Safe Browser (Android),Domain reputation pre-check,Tapiwa,High,2,Known bad domains blocked pre-load
+Safe Browser (Android),Text classifier placeholder (rules),Tapiwa,High,3,Risk score computed on page text
+Safe Browser (Android),Image blur pipeline (thumbnails),Tapiwa,High,3,Risky images blurred by default
+Safe Browser (Android),Reason codes + PIN override,Tapiwa,High,2,Interstitial shows reason; PIN override works
+DNS Filter (Android),VpnService skeleton + DoH to resolver,Tapiwa,High,4,All DNS via local DoH
+DNS Filter (Android),Block outbound DoH to unknown endpoints,Tapiwa,High,2,Child/Teen profiles verified
+DNS Filter (Android),Policy profiles wired to DNS rules,Tapiwa,High,2,Profile switches update DNS behavior
+Desktop DNS,Design resolver strategy and UI states,Tapiwa,High,2,Spec approved
+Desktop DNS,Tray app (Electron) shows status,Tapiwa,Medium,3,Auto-start + status indicator
+Desktop DNS,PIN lock for changes,Tapiwa,High,2,Cannot change DNS without PIN
+Browser Extension,Manifest V3 scaffolding,Tapiwa,High,1,Loads in Chrome dev mode
+Browser Extension,SafeSearch enforcement for engines,Tapiwa,High,2,Queries rewritten with params
+Browser Extension,Content script: blur risky thumbnails,Tapiwa,High,3,Blur applies on results pages
+Browser Extension,Options page with PIN lock,Tapiwa,High,2,PIN required to disable
+Halal Hub,Curated tiles list and links,Tapiwa,Medium,1,Tiles open vetted sources
+QA,Test plan written from acceptance criteria,Tapiwa,High,2,Plan approved
+Release,MVP packaging instructions (APK/installer/extension),Tapiwa,High,2,Docs complete

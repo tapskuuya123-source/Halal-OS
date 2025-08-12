@@ -1,0 +1,117 @@
+The Halal Digital Pledge: A Policy for Ethical Filtering and Family-Safe Technology
+Mission Statement 
+We pledge to build a secure, modern, and spiritually conscious digital ecosystem for Muslims. Our operating system and search engine will protect users from haram content, promote Islamic values, and empower families with meaningful control over their digital lives. This initiative is rooted in the belief that technology should serve faith, not compromise it.
+
+Content Blocking Policy 
+Our system will automatically restrict access to content that is widely recognized as haram in Islam, including but not limited to:
+- Pornographic or sexually explicit material
+- Depictions or endorsements of drug use, alcohol, or gambling
+- Blasphemous or anti-Islamic content
+- Violent or abusive media without educational or religious context
+- Music or entertainment that promotes immoral behavior
+- Unfiltered social media platforms with unrestricted access to haram content
+
+Filtering Criteria and Decision-Making 
+Our filtering engine will use a multi-layered approach:
+- Community-informed guidelines based on scholarly consensus and Islamic jurisprudence
+- AI-powered content analysis to detect and exclude haram material
+- User-defined parameters for stricter or more lenient filtering based on madhhab or personal conviction
+- Manual review and curation for featured apps, videos, and articles
+A Sharia advisory group will review and approve default filtering rules to ensure religious integrity and technical excellence.
+
+Appeals and User Feedback 
+We recognize that content filtering is complex. Users may:
+- Report false positives or negatives directly through the OS or search engine
+- Request scholarly review of disputed content
+- Suggest improvements to filtering logic or app listings
+- Track appeal status transparently through their dashboard
+Our goal is not censorship, but spiritual protection. We will strive for balance, accuracy, and respect for diverse Islamic perspectives.
+
+Privacy and Data Protection
+- Only essential data is collected to operate the service
+- No personal identifiers are stored by default
+- Family analytics (e.g. time spent on apps) are stored locally unless parents opt in to cloud sync
+- All data in transit is encrypted using industry-standard protocols
+- Logs auto-expire after a set period to preserve privacy
+
+Governance and Transparency
+- A Sharia advisory group signs off on default rules
+- Every block action includes a reason code (e.g. “explicit imagery detected” or “domain on blocklist”)
+- Adults with a secure PIN can override blocks; overrides are logged locally
+- All filtering decisions are explainable and appealable
+
+Roles and Control 
+Profiles are designed to reflect age and responsibility levels:
+- Child: Strict allowlist, SafeSearch locked, no sideloading
+- Teen: Curated allowlist plus filtered web, PIN required for contextual content
+- Adult-Strict: Full web with strict filtering, PIN override for restricted content
+- Adult-Balanced: Full web with filtering and warnings, contextual content viewable without PIN
+- Admin: Full access, can override and set household policy
+Each profile maps to a policy with specific thresholds and permissions. Admins can modify or create custom policies; changes require a PIN and are logged.
+
+Content Taxonomy and Severity Scoring 
+Our filtering backbone uses machine-readable rules based on Islamic ethics:
+Category | Description | Severity Score
+Forbidden | Pornography, sexualized thumbnails, gambling, alcohol/drug promotion, evasion tools | 90–100
+Restricted/Contextual | Medical education, violent news, academic/fiqh terms — blurred by default, PIN required | 50–89
+Allowed | Islamic education, family-friendly content, productivity, learning | 0–49
+Each profile sets a maximum allowed severity score. Content above the threshold is blocked or blurred.
+
+Enforcement Levels by Profile
+Profile | Experience
+Child | Allowlist-only apps/sites, SafeSearch locked, skin-tone blur, DNS locked, no sideloading
+Teen | Curated allowlist plus filtered web, PIN required for contextual content
+Adult-Strict | Full web with strict filtering, PIN override for restricted content
+Adult-Balanced | Full web with filtering and warnings, contextual content viewable without PIN
+Admin | Full access, can override and set household policy
+
+Filter Pipeline Architecture 
+A fast, layered, and explainable system:
+1. Reputation: Known allow/block lists, SafeSearch enforced
+2. Heuristics: URL patterns, keywords, emojis, hashtags
+3. On-device Machine Learning: 
+   - Text classifier (multi-language)
+   - Image scan for nudity signals
+   - OCR for embedded text
+   - Video analysis via thumbnail and transcript/ASR
+4. Decision: Compute risk score and compare to profile threshold
+5. Action: Allow, blur, show interstitial warning, or block — with reason code and appeal option
+
+Anti-Evasion Measures
+- Local encrypted DNS resolver; outbound DNS/DoH to unknown resolvers blocked
+- VPN/proxy apps blocked in Child and Teen profiles
+- Only approved browsers allowed; unknown webviews blocked
+- Tamper detection alerts Admin if policies change
+
+Minimum Viable Product (MVP) Roadmap: 6–9 Months
+Phones (Android First)
+- Halal Launcher: prayer times, Quran, learning, Safe Search bar
+- Safe Browser: page/image classifiers, blur-by-default, PIN override
+- Local DNS filter via VPN service; profile manager with PIN
+Desktops (Windows/macOS/Linux)
+- DNS controller app and browser extension
+- Extension: page classification, thumbnail blur, SafeSearch enforcement, reason codes
+Halal Hub
+- Curated tiles for Quran, kids’ education, trusted scholars, halal entertainment
+- Community flagging to improve blocklists
+Halal Search (Months 4–9)
+- Proxy existing search index with SafeSearch
+- Re-rank and filter results using classifiers
+- Crawl trusted sources for elevation
+- Private by default; no personal tracking
+OS Variants (Months 7–14)
+- Android fork: launcher and filters baked in, secure boot, enforced profiles
+- Linux distro: Ubuntu/Debian base, safe browser, encrypted disk, family setup wizard
+
+Technology Stack
+- Android: Kotlin, WorkManager, Foreground Service, TensorFlow Lite, WebView/GeckoView
+- Desktop: Electron UI, Rust/Go DNS service, TypeScript browser extensions
+- ML Models: DistilBERT or fastText classifiers, lightweight nudity detector, OCR via Tesseract or PaddleOCR
+- Cloud: Minimal API for appeals and sync, CDN for model updates
+
+Quality and Safety Loop
+- A/B test thresholds per profile
+- Only anonymized metrics tracked
+- Admin-flagged mistakes go to moderation queue
+- Weekly model updates
+- Red-team testing against common evasion tactics
